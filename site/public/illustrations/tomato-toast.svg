@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A slice of tomato toast">
+  <rect width="640" height="360" fill="#fbe3d3"/>
+  <path d="M190 250c-30-20-30-150 0-170h260c30 20 30 150 0 170z" fill="#d9a05b"/>
+  <path d="M215 238c-22-16-22-120 0-136h210c22 16 22 120 0 136z" fill="#f6e3c0"/>
+  <g fill="#d94a35">
+    <circle cx="265" cy="180" r="22"/>
+    <circle cx="320" cy="160" r="24"/>
+    <circle cx="370" cy="190" r="20"/>
+    <circle cx="305" cy="210" r="18"/>
+  </g>
+  <g fill="#4f8a3d">
+    <ellipse cx="340" cy="140" rx="18" ry="8" transform="rotate(-20 340 140)"/>
+    <ellipse cx="280" cy="220" rx="16" ry="7" transform="rotate(15 280 220)"/>
+  </g>
+</svg>

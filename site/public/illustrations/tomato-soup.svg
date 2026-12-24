@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A pot of tomato soup">
+  <rect width="640" height="360" fill="#f6ded0"/>
+  <rect x="180" y="130" width="280" height="150" rx="22" fill="#6c757d"/>
+  <rect x="160" y="112" width="320" height="30" rx="15" fill="#8b949c"/>
+  <ellipse cx="320" cy="140" rx="130" ry="20" fill="#d94a35"/>
+  <ellipse cx="290" cy="138" rx="26" ry="8" fill="#f08a6a"/>
+  <ellipse cx="360" cy="142" rx="18" ry="6" fill="#f6e3c0"/>
+  <path d="M220 130c-10-30 30-40 20-70M320 128c-10-30 30-40 20-70M420 130c-10-30 30-40 20-70" stroke="#c9ced3" stroke-width="9" fill="none" stroke-linecap="round"/>
+</svg>

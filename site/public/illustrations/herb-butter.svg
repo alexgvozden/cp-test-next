@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A block of herb butter">
+  <rect width="640" height="360" fill="#e7f0d8"/>
+  <rect x="180" y="110" width="280" height="160" rx="18" fill="#f8e7a1"/>
+  <rect x="180" y="110" width="280" height="40" rx="18" fill="#fbf2c8"/>
+  <g fill="#4f8a3d">
+    <circle cx="240" cy="200" r="12"/>
+    <circle cx="300" cy="230" r="10"/>
+    <circle cx="360" cy="190" r="13"/>
+    <circle cx="410" cy="225" r="9"/>
+    <circle cx="270" cy="160" r="7"/>
+  </g>
+  <path d="M80 300c70-30 150-10 220 0s200 20 260-10" stroke="#b9d39e" stroke-width="10" fill="none" stroke-linecap="round"/>
+</svg>

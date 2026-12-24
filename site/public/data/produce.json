@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-01",
+  "items": [
+    { "name": "Leeks", "season": "Winter", "tip": "Soften slowly in butter for soups and tarts." },
+    { "name": "Lemons", "season": "Winter", "tip": "Zest them before juicing and freeze the zest." },
+    { "name": "Blood oranges", "season": "Winter", "tip": "Best eaten raw so the colour stays bright." },
+    { "name": "Sprouts", "season": "Winter", "tip": "Halve and roast hot until the edges crisp." },
+    { "name": "Parsnips", "season": "Winter", "tip": "Roast with honey and a little mustard." },
+    { "name": "Rhubarb", "season": "Spring", "tip": "Pairs well with ginger and orange." }
+  ]
+}

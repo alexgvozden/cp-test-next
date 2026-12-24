@@ -1,0 +1,15 @@
+node_modules/
+site/node_modules/
+site/out/
+site/.next/
+out/
+dist/
+.next/
+coverage/
+test-results/
+playwright-report/
+*.local
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
