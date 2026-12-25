@@ -50,11 +50,7 @@ export const recipes: Recipe[] = [
       '1 small garlic clove, crushed',
       'Zest of half a lemon',
     ],
-    steps: [
-      { instruction: 'Mash the soft butter with a fork until smooth.' },
-      { instruction: 'Mix in the parsley, chives, garlic and lemon zest.' },
-      { instruction: 'Shape into a log, wrap and chill until firm.' },
-    ],
+    steps: [],
   },
   {
     slug: 'tomato-toast',
