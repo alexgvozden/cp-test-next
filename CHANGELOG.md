@@ -4,10 +4,6 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
-### Fixed
-
-- Herb butter now includes method steps, and recipes without steps no longer show the Start cooking button.
-
 ## [0.1.0] - 2026-12-25
 
 ### Added
