@@ -4,6 +4,10 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+### Fixed
+
+- Recipes without cooking steps no longer show a Start cooking button.
+
 ## [0.1.0] - 2026-12-25
 
 ### Added
