@@ -13,9 +13,20 @@ export default function RecipeActions({ title, steps }: RecipeActionsProps) {
   const [cooking, setCooking] = useState(false);
 
   function startCooking() {
-    const first = steps[0].instruction;
+    const first = steps[0]?.instruction;
+    if (!first) {
+      return;
+    }
     setActiveStep(first);
     setCooking(true);
+  }
+
+  if (steps.length === 0) {
+    return (
+      <div className="recipe-actions">
+        <p>No method steps have been added for this recipe yet.</p>
+      </div>
+    );
   }
 
   if (cooking) {
