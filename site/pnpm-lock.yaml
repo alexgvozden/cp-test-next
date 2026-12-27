@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@continuous-product/server':
-        specifier: 0.1.2
-        version: 0.1.2
+        specifier: 0.1.4
+        version: 0.1.4
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.21)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -121,8 +121,8 @@ packages:
   '@cacheable/utils@2.5.2':
     resolution: {integrity: sha512-tg+/fHidqcD3cDa1n3CzrGjCVL9UzxP4UORvMgNtR1qSa3k95v8qkD3JfigHJwkoyec3ewI4pDlSIvWbs709pQ==}
 
-  '@continuous-product/server@0.1.2':
-    resolution: {integrity: sha512-NmqzC1eqAb6f5AKk143PZ213YAhL4nTIojAReUjtO6WthI73O2eVsUzaC6wOD2ps807LOgoaRNZDum3Rg8C33Q==}
+  '@continuous-product/server@0.1.4':
+    resolution: {integrity: sha512-6ZeKIVsUAWGISrBDwVWDXMzbK+CAkAhImNAqwdlBi/ZBZ5nbUygLj4xPL/VGtQWqnVrVbMSLiyeRYex6SyDPWg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1960,7 +1960,7 @@ snapshots:
       hashery: 3.0.6
       keyv: 5.6.0
 
-  '@continuous-product/server@0.1.2': {}
+  '@continuous-product/server@0.1.4': {}
 
   '@emnapi/runtime@1.11.3':
     dependencies:
