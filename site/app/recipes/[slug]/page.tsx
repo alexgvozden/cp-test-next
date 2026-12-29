@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { findRecipe, recipes } from '../../../lib/recipes';
 import { asset } from '../../../lib/site';
+import Ingredients from './Ingredients';
 import RecipeActions from './RecipeActions';
 
 export const dynamicParams = false;
@@ -45,11 +46,7 @@ export default async function RecipePage({ params }: RecipePageProps) {
         height={360}
       />
       <h2>Ingredients</h2>
-      <ul>
-        {recipe.ingredients.map((ingredient) => (
-          <li key={ingredient}>{ingredient}</li>
-        ))}
-      </ul>
+      <Ingredients ingredients={recipe.ingredients} />
       <h2>Method</h2>
       <RecipeActions title={recipe.title} steps={recipe.steps} />
     </article>
