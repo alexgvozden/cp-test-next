@@ -7,6 +7,7 @@ All notable changes to this project are recorded here. The format follows [Keep 
 ### Fixed
 
 - Recipes without cooking steps no longer show a Start cooking button.
+- Ingredients without an amount no longer stop the ingredient list from doubling.
 
 ## [0.1.0] - 2026-12-25
 
